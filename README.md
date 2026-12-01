@@ -98,3 +98,4 @@ git commit -m "Initialisation du projet"
 - Hatim
 - Hamza
 - MED EL IDRISSI
+- HASRI Abdelghafour
